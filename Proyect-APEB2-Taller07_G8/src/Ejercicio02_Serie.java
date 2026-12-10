@@ -7,7 +7,9 @@
  */
 
 public class Ejercicio02_Serie {
-    //AQUÍ AGREGUE TODO SU CÓDIGO...
+    public static void main(String[] args) {
+        Scanner tcl = new Scanner(System.in);
+    }
 }
 
 /***

@@ -1,10 +1,8 @@
-
 import java.util.Scanner;
 /**
  * Ejercicio 01: "Con el objetivo practicar el uso del ciclo repetitivo for, 
  * se propone que dado un límite, se presenten las siguientes figuras. 
  * Por ejemplo si el límite es 4:
-
 Figura 1:
 
 *
@@ -30,7 +28,6 @@ Figura 3:
  * @author Jhoel, Antony
  * @version 1.0
  */
-
 public class Ejercicio01_Figuras {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
@@ -77,5 +74,27 @@ public class Ejercicio01_Figuras {
 }
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run:
+Deme lim: 
+4
+Figura 1: 
+*
+**
+***
+****
+Figura 2: 
+   *
+  ***
+ *****
+*******
+Figura 3: 
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
+BUILD SUCCESSFUL (total time: 2 seconds)
+
  */
