@@ -24,10 +24,10 @@ public class Ejercicio02_Serie {
                 }
             }
             if (esPrimo == true) {
+                System.out.print(fib + "/" + sec + ", ");
                 fib = a + b;
                 a = b;
                 b = fib;
-                System.out.print(fib + "/" + sec + ", ");
                 cantP++;
             }
             sec++;
@@ -40,6 +40,7 @@ public class Ejercicio02_Serie {
  * *
  * EVIDENCIA DEL RUN:
  * run-single:
-1/2,2/3,3/5,5/7,8/11,13/13,21/17,34/19,55/23,89/29,
+1/2, 1/3, 2/5, 3/7, 5/11, 8/13, 13/17, 21/19, 34/23, 55/29, 
 BUILD SUCCESSFUL (total time: 0 seconds)
+
  */
