@@ -4,7 +4,7 @@
  * @version 1.0
  */
 
-public class Ejercicio0x_NomProb {
+public class Ejerciciox_NomProb {
     //AQUÍ AGREGUE TODO SU CÓDIGO...
 }
 
